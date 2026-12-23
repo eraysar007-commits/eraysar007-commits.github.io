@@ -24,3 +24,7 @@ Kontrol: `grep -n "{{" *.html` yayından sonra boş dönmeli.
 3. Yasal sayfada bir değişiklik yaptığında `{{TARIH}}` yerine yazılan tarihi güncelle.
 4. İletişim e-postası değişirse tüm dosyalarda `eraygs001@hotmail.com` aranıp değiştirilir.
 5. Mağaza yayınlanınca `index.html` içindeki "yakında" ibaresi (TR + EN) mağaza bağlantısıyla değiştirilir.
+
+## Oyunlar
+
+`oyunlar/`: AGENT XI dışındaki mobil oyunların ortak gizlilik ve destek sayfaları (TR + EN).
